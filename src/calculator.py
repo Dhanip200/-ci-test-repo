@@ -1,14 +1,1 @@
-def find_max(numbers):
-    max_val = numbers[0]
-    for n in numbers:
-        if n < max_val:  # bug: should be >
-            max_val = n
-    return max_val
-
-
-def add(a, b):
-    return a + b
-
-
-def subtract(a, b):
-    return a - b
+def find_max(numbers):\n    max_val = numbers[0]\n    for n in numbers:\n        if n > max_val:\n            max_val = n\n    return max_val\n\n\ndef add(a, b):\n    return a + b\n\n\ndef subtract(a, b):\n    return a - b\n
